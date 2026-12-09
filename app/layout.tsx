@@ -14,7 +14,7 @@ const dmMono = DM_Mono({
 })
 
 export const metadata: Metadata = {
-  title: "project da",
+  title: "Lonche",
   description: "Every table, scored by your crew.",
 }
 
