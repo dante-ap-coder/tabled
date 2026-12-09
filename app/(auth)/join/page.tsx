@@ -5,7 +5,7 @@ import { checkInvite } from "../../actions"
 import { AuthShell } from "../shell"
 import { JoinForm } from "./join-form"
 
-export const metadata = { title: "Join your table · project da" }
+export const metadata = { title: "Join your table · Lonche" }
 
 export default async function JoinPage({
   searchParams,

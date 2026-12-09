@@ -124,7 +124,7 @@ export function Logo({ dark, big }: { dark?: boolean; big?: boolean }) {
           big ? "size-9 rounded-lg text-[21px]" : "size-7.5 text-[17px]"
         )}
       >
-        P
+        L
       </span>
       <span
         className={cn(
@@ -133,7 +133,7 @@ export function Logo({ dark, big }: { dark?: boolean; big?: boolean }) {
           big ? "text-2xl" : "text-[21px]"
         )}
       >
-        project da
+        Lonche
       </span>
     </span>
   )
