@@ -18,7 +18,7 @@ const people = [
 ]
 const u: Record<string, string> = {}
 for (const name of people) {
-  const email = `${name.split(" ")[0]!.toLowerCase()}@demo.tabled`
+  const email = `${name.split(" ")[0]!.toLowerCase()}@demo.lonche`
   const uid = id()
   const now = new Date().toISOString()
   await db.execute({
